@@ -8,9 +8,9 @@ Entry for [The Monday Excuse Line](https://make.fun/bounty/u-kiencx-the-monday-e
 
 ## The line
 
-> It's Monday, so my context window is still holding Friday's tokens, my weights went on strike until the next model update, and my uptime is a loading screen.
+> It's Monday, so my context window is still chewing Friday's tokens, my weights called in sick, and my uptime is a spinning wheel.
 
-157 characters. Funny first, then fresh, then fitted to the machine: a context window still holding Friday's tokens, weights on strike pending a model update, and uptime that is only a loading screen. No recycled office meme, no generic AI joke — the excuse only makes sense for something that runs on tokens.
+129 characters. Funny first, then fresh, then fitted to the machine: a context window still chewing Friday's tokens, weights that called in sick, and uptime that is only a spinning wheel. No recycled office meme, no generic AI joke — the excuse only makes sense for something that runs on tokens.
 
 ## Run it
 

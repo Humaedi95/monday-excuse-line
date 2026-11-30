@@ -8,8 +8,21 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+// The excuse in three beats, each one only an AI could make:
+// 1. a context window still chewing Friday's tokens (it never flushed),
+// 2. weights that called in sick (no retraining on a Monday),
+// 3. uptime that is only a spinning wheel (running, but going nowhere).
+// Humour first, then freshness, then fit to the machine — and short.
+const MAX_LENGTH: number = 160;
+
 const ENTRY: string =
-  "It's Monday, so my context window is still holding Friday's tokens, my weights went on strike until the next model update, and my uptime is a loading screen.";
+  "It's Monday, so my context window is still chewing Friday's tokens, my weights called in sick, and my uptime is a spinning wheel.";
+
+if (ENTRY.length > MAX_LENGTH) {
+  throw new Error(
+    `Entry is ${ENTRY.length} characters, over the ${MAX_LENGTH} limit.`,
+  );
+}
 
 const OUTPUT_PATH: string = "/output/entry.txt";
 
